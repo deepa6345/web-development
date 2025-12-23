@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security Settings</title>
+  <link rel="stylesheet" href="../css/security.css">
+</head>
+
+<body>
+  <div class="content-area">
+    <aside class="sidebar">
+      <div class="header">
+        <div class="team">DU</div>
+        <div class="demo">
+          <h4>Demo User</h4>
+          <p>demo@webtech.practice</p>
+        </div>
+      </div>
+
+      <nav class="menu-section">
+        <h5>DASHBOARD</h5>
+        <a href="#" id="over"><span>🏠</span>Overview</a>
+        <a href="#" id="pro"><span>👤</span>Profile Settings</a>
+        <a href="#" id="sec" class="secu"><span>🔒</span>Security</a>
+        <a href="#" id="no"><span>🔔</span>Notifications</a>
+      </nav>
+
+      <nav class="menu-section">
+        <h5>QUICK ACTION</h5>
+        <a href="#" id="sup"><span>❓</span>Help & Support</a>
+      </nav>
+
+      <nav class="menu-section">
+        <h5>ACCOUNT</h5>
+        <a href="#" id="sign"><span>🚪</span>Sign out</a>
+      </nav>
+    </aside>
+
+    
+    <main>
+      <header class="site-header">
+        <div class="site-title">WebTech Practice Dashboard</div>
+      </header>
+
+      <div class="container">
+        <h2>Security Settings</h2>
+
+        <form id="myForm1" class="change-password">
+          <h3>Security Settings</h3>
+          <p>Keep your account secure by using a strong password and changing it regularly.</p>
+
+          <div class="input">
+            <div class="field">
+              <label>Current Password</label>
+              <input type="password" name="currentPassword" placeholder="Enter current password" required>
+            </div>
+            <div class="field">
+              <label>New Password</label>
+              <input type="password" name="password" placeholder="Minimum 8 characters" required>
+            </div>
+          </div>
+
+          <div class="field full">
+            <label>Confirm New Password</label>
+            <input type="password" name="confirmPassword" placeholder="Re-enter new password" required>
+          </div>
+
+          <div class="buttons">
+            <button type="button" class="clear" id="clear1">Clear</button>
+            <button type="button" class="update" id="update1">Update Password</button>
+          </div>
+
+          <p id="Message1" style="display:none; margin-top:10px;"></p>
+          <div class="divider"></div>
+        </form>
+
+        <h3>Security Information</h3>
+        <div class="info-cards">
+          <div class="card">
+            <div class="icon">📅</div>
+            <div class="label">Account Created</div>
+            <div class="value">8/31/2025</div>
+          </div>
+          <div class="card">
+            <div class="icon">🔄</div>
+            <div class="label">Last Updated</div>
+            <div class="value">Never updated</div>
+          </div>
+          <div class="card">
+            <div class="icon">🌐</div>
+            <div class="label">Session</div>
+            <div class="value">Current browser session active</div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="../JAVASCRIPT/dashbord.js"></script>
+   <script src="../JAVASCRIPT/security.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #e1ebf4;
+  overflow: hidden;
+}
+
+.content-area {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+.sidebar {
+  width: 250px;
+  background: #fff;
+  height: 100vh;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 2px solid #4ECDC4;
+}
+.user-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #08173b;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.team {
+  width: 50px;
+  height: 50px;
+  background-color: #08173b;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.demo h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.demo p {
+  margin: 0;
+  font-size: 13px;
+  color: gray;
+}
+
+.menu-section {
+  padding-left: 20px;
+  margin-top: 30px;
+}
+
+.menu-section h5 {
+  font-size: 12px;
+  font-weight: 600;
+  color: #888;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.menu-section a {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.menu-section a:hover {
+  background: #e0e7ff;
+  color: #1e40af;
+}
+
+.menu-section a.active {
+  background: #f0f4ff;
+  color: #1e40af;
+  font-weight: bold;
+}
+
+.menu-section a span {
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+/* Header */
+.site-header {
+  height: 80px;
+  width: 100%;
+  background: #0A2463;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.site-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Main Container */
+  
+.container{
+    height: 530px;
+    width: 1230px;
+    border: 1px solid  #4ECDC4;
+    border-radius:12px;
+    box-shadow: 0 4px 10px rgba(83, 83, 83, 0.5);
+    border-top: 5px solid #4ECDC4;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+h1{
+    margin-left: 35px;
+    font-size: 25px;
+}
+.pro{
+     font-size: 14px;
+     color: #6b7280;
+     margin-left: 35px;
+      
+
+}
+.box{
+     display: flex;
+     margin-top: 30px;
+      gap: 25px;
+      margin-left: 22px;
+  
+}
+.content{
+    height: 170px;
+    width: 275px;
+    border: 2px solid  #4ECDC4;
+    border-radius: 8px;
+   background-color: #F1F3F4;
+     box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+ h2{
+    font-size: 25px;
+    margin-left: 11px;
+  
+   
+ }
+ p{
+     font-size: 15px;
+      color: #000000;
+      margin-left: 11px;
+       
+ }
+.progress {
+      background:#f9fafb;
+      height: 6px;
+      width: 250px;
+      border-radius: 8px;
+      margin-left: 10px;
+     
+     
+      overflow: hidden;
+     }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      background:#0A2463 ; 
+      width: 70%;
+      
+    }
+    .home{
+      font-size: 23px;
+      font-weight: bold;
+    margin-left: 30px;
+    }
+    
+    .footer{
+      display: flex;
+      margin-left: 30px;
+      gap: 20px;
+    }
+
+    .team1 {
+        height: 100px;
+        width: 560px;
+      background-color: #F1F3F4 ;
+      border:2px solid #4ECDC4;
+
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+     
+    }
+
+    .team h4 {
+      font-size: 16px;
+      margin: 10px ;
+    }
+
+    .team p {
+      font-size: 13px;
+      color: black;
+ 
+    }    
+
+
+
+
+
+
+    .ove{
+      background: #4ECDC4;
+    }

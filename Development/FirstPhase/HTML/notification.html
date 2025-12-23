@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notification Settings</title>
+   <link rel="stylesheet" href="../css/notification.css">
+
+</head>
+<body>
+  <div class="content-area">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="header">
+        <div class="user-icon">DU</div>
+        <div class="demo">
+          <h4>Demo User</h4>
+          <p>demo@webtech.practice</p>
+        </div>
+      </div>
+
+      <nav class="menu-section">
+        <h5>DASHBOARD</h5>
+        <a href="#" id="over"><span>🏠</span>Overview</a>
+        <a href="#"id="pro"><span>👤</span>Profile Settings</a>
+        <a href="#"id="sec"><span>🔒</span>Security</a>
+        <a href="#"id="no" class="noti" ><span>🔔</span>Notification</a>
+      </nav>
+
+      <nav class="menu-section">
+        <h5>QUICK ACTION</h5>
+        <a href="#" id="sup"><span>❓</span>Help & Support</a>
+      </nav>
+
+      <nav class="menu-section">
+        <h5>ACCOUNT</h5>
+        <a href="#"><span>🚪</span>Sign out</a>
+      </nav>
+    </aside>
+   
+
+    <!-- Main Content -->
+     
+    <main>
+     <header class="site-header">
+      <div class="site-title">WebTech Practice Dashboard</div>
+     </header>
+
+      <div class="container">
+        <section class="content">
+          <h2>Notifications</h2>
+          <h3>🔔 Notification Preferences</h3>
+          <p class="lead">
+            Manage how and when you receive notifications about your account activity.
+          </p>
+
+          <div class="preference-box">
+            <div class="pref-card">
+              <div class="pref-icon">📧</div>
+              <h3>Email Notifications</h3>
+              <p>Receive important updates via email</p>
+              <div class="action">
+                <input type="checkbox" checked />
+                <label>Enable email notifications</label>
+              </div>
+            </div>
+
+            <div class="pref-card">
+              <div class="pref-icon">🔒</div>
+              <h3>Security Alerts</h3>
+              <p>Get notified about security changes</p>
+              <div class="action">
+                <input type="checkbox" checked />
+                <label>Enable security alerts</label>
+              </div>
+            </div>
+          </div>
+
+          <h3>📋 Recent Activity</h3>
+          <div class="recent-activity">
+            <div class="activity-icon">✅</div>
+            <div class="activity-details">
+              <h4>Profile Updated</h4>
+              <p>Your profile information was successfully updated</p>
+              <span>Today</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="../JAVASCRIPT/dashbord.js"></script>
+
+</body>
+</html>
